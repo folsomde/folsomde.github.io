@@ -16,13 +16,14 @@ In the feed below, you can find a summary post for each paper I've led or co-led
 See the posts themselves for more details, or view my full publication record on the following databases:
 
 <div style="justify-content: space-evenly;display: flex;flex-flow: row wrap;">
-{% comment %}<a class="button" href="https://scixplorer.org/search?q=orcid:0000-0002-1544-1381&sort=date+desc" aria-label='NASA/ADS'>
-	<i class="fa fa-search" style='transform:scaleX(-1)'></i>&nbsp;&nbsp;<b>NASA/ADS</b>
+<a class="button" href="https://scixplorer.org/search?q=orcid:0000-0002-1544-1381&sort=date+desc" aria-label='NASA/ADS'>
+	<i class="ai ai-ads ai-lg"></i>&nbsp;&nbsp;<b>NASA/ADS</b>
 </a>
-{% endcomment %}
+{% comment %}
 <a class="button" href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-1544-1381&sort=date+desc" aria-label='NASA/ADS'>
 	<i class="ai ai-ads ai-lg"></i>&nbsp;&nbsp;<b>NASA/ADS</b>
 </a>
+{% endcomment %}
 
 <a class="button" href="https://scholar.google.com/citations?user=ukPpar4AAAAJ" aria-label='Google Scholar'>
 	<i class="fa-brands fa-google-scholar"></i>&nbsp;&nbsp;<b>Google Scholar</b>
